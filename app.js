@@ -40,6 +40,7 @@
     $('#cookieOk').addEventListener('click', function () {
       lsSet('rm_cookie', '1');
       cookie.classList.remove('show');
+      if (window.__rmPromo) window.__rmPromo();
     });
   }
 
@@ -255,7 +256,8 @@
   /* promo banner (home only, once per browser unless dismissed) */
   var promo = $('#promo');
   if (promo && !lsGet('rm_promo')) {
-    setTimeout(function () { promo.classList.add('show'); }, 2500);
+    window.__rmPromo = function () { if (!(cookie && cookie.classList.contains('show'))) promo.classList.add('show'); };
+    setTimeout(window.__rmPromo, 2500);
     $('#promoClose').addEventListener('click', function () {
       promo.classList.remove('show');
       lsSet('rm_promo', '1');

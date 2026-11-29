@@ -18,7 +18,7 @@ button{font-family:inherit}
 .brand img{width:44px;height:44px;border-radius:22%;display:block;box-shadow:0 1px 4px rgba(0,0,0,.2)}
 .brand-name{font-size:23px;font-weight:700;line-height:1.2}
 .brand-name em{color:var(--red);font-style:normal}
-.brand-sub{display:block;color:#817571;font-size:9px;letter-spacing:.24em;font-family:var(--mono);direction:ltr;text-align:start}
+.brand-sub{display:block;color:#5f5a57;font-size:9px;letter-spacing:.24em;font-family:var(--mono);direction:ltr;text-align:start}
 .nav{display:flex;align-items:center;gap:24px;margin-inline-start:12px}
 .nav a{color:#4d4a47;text-decoration:none;font-weight:600;font-size:14px;padding:6px 0;border-bottom:3px solid transparent}
 .nav a:hover,.nav a[aria-current="page"]{color:var(--red);border-bottom-color:var(--red)}
@@ -34,7 +34,7 @@ button{font-family:inherit}
 }
 
 /* promo */
-.promo{position:relative;z-index:20;display:none;align-items:center;gap:11px;background:linear-gradient(135deg,#272525,#3b2b2e);color:#fff6ed;border-radius:16px;padding:10px 12px;margin:14px auto 0;width:min(1200px,calc(100% - 40px));box-shadow:0 6px 20px #1f131630}
+.promo{position:fixed;inset-inline:0;bottom:12px;margin:0 auto;z-index:65;display:none;align-items:center;gap:11px;background:linear-gradient(135deg,#272525,#3b2b2e);color:#fff6ed;border-radius:16px;padding:10px 12px;width:min(560px,calc(100% - 24px));box-shadow:0 6px 20px #1f131630}
 .promo.show{display:flex}
 .promo .p-ico{width:40px;height:40px;flex-shrink:0}
 .promo .p-txt{flex:1;min-width:0}
@@ -186,6 +186,7 @@ details.faq p{margin:8px 0 0}
 @keyframes spin{to{transform:rotate(360deg)}}
 body.player-open{padding-bottom:90px}
 body.player-open .cookie{bottom:96px}
+body.player-open .promo{bottom:96px}
 .toast{position:fixed;bottom:100px;left:50%;transform:translate(-50%,10px);z-index:80;background:#332a2d;color:#fff6ed;padding:10px 19px;border-radius:12px;opacity:0;pointer-events:none;transition:.2s;font-size:13.5px;text-align:center;max-width:90vw}
 .toast.show{opacity:1;transform:translate(-50%,0)}
 
