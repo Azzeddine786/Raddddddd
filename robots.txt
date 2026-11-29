@@ -1,10 +1,10 @@
-
 # ==========================================
 # Radio Maroc - Robots.txt
 # SEO & Google AdSense Friendly
 # https://radiomaroc.live
 # ==========================================
 
+# جميع محركات البحث والزوار
 User-agent: *
 Allow: /
 
