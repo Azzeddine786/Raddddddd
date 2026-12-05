@@ -158,6 +158,7 @@ def grab(pat, s):
     return m.group(0) if m else ''
 GTM_HEAD = grab(r'<!-- ============ Google Tag Manager ============ -->.*?<!-- ============ End Google Tag Manager ============ -->', ar_index)
 GA_HEAD = grab(r'<!-- ============ Google Analytics ============ -->.*?<!-- ============ End Google Analytics ============ -->', ar_index)
+AADS_AD = '<!-- BEGIN AADS AD UNIT 2464441 -->\n<div style="position: absolute; z-index: 99999">\n<input autocomplete="off" type="checkbox" id="aadsstickymxavlj4u" hidden />\n<div style="padding-top: auto; padding-bottom: 0;">\n<div style="width:100%;height:auto;position:fixed;text-align:center;font-size:0;top:0;left:0;right:0;margin:auto">\n<label for="aadsstickymxavlj4u" style="top: 50%;transform: translateY(-50%);right:24px;; position: absolute;border-radius: 4px; background: rgba(248, 248, 249, 0.70); padding: 4px;z-index: 99999;cursor:pointer">\n<svg fill="#000000" height="16px" width="16px" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 490 490"><polygon points="456.851,0 245,212.564 33.149,0 0.708,32.337 212.669,245.004 0.708,457.678 33.149,490 245,277.443 456.851,490 489.292,457.678 277.331,245.004 489.292,32.337 "/></svg>\n</label>\n<div id="frame" style="width: 100%;margin: auto;position: relative; z-index: 99998;"><iframe data-aa=2464441 src=//acceptable.a-ads.com/2464441/?size=Adaptive style=\'border:0; padding:0; width:70%; height:auto; overflow:hidden; margin: auto\'></iframe></div>\n</div>\n<style>#aadsstickymxavlj4u:checked + div {display: none;}</style>\n</div></div>\n<!-- END AADS AD UNIT 2464441 -->\n'
 GTM_NS = grab(r'<!-- ============ Google Tag Manager \(noscript\) ============ -->.*?<!-- ============ End Google Tag Manager \(noscript\) ============ -->', ar_index)
 WPADM = grab(r'<!-- ============ wpadmngr Ad Manager ============ -->.*?<!-- ============ End wpadmngr ============ -->', ar_index)
 SWREG = grab(r'<!-- ============ Service Worker ============ -->.*?<!-- ============ End Service Worker ============ -->', ar_index)
@@ -281,12 +282,12 @@ def station_texts(lang, key):
     if lang == 'ar':
         return st['ar_h1'], st['ar_mt'], st['ar_md']
     if lang == 'fr':
-        mt = n + ' en direct : fréquence et programmes | Radio Maroc'
-        if len(mt) > 65: mt = n + ' en direct | Radio Maroc'
-        return (n + ' en direct : fréquence, programmes et écoute gratuite', mt,
-                'Écoutez %s en direct : station %s basée à %s, en %s. Fréquence FM, programmes et écoute gratuite sur mobile.' % (n, cat.lower(), city, langs))
-    return (n + ' Live: Listen Online, FM Frequency and Programs', n + ' live: frequency and programs | Radio Maroc',
-            'Listen to %s live: a %s station based in %s broadcasting in %s. FM frequency info, programs and free online listening.' % (n, cat.lower(), city, langs))
+        mt = 'Écouter ' + n + ' en direct gratuit | Radio Maroc'
+        if len(mt) > 66: mt = 'Écouter ' + n + ' en direct | Radio Maroc'
+        return (n + ' en direct : programmes et écoute gratuite', mt,
+                'Écoutez %s en direct : station %s basée à %s, en %s. Écoute gratuite en un clic sur mobile, sans inscription.' % (n, cat.lower(), city, langs))
+    return (n + ' Live: Listen Online Free, Programs and Info', 'Listen to ' + n + ' Live Online Free | Radio Maroc',
+            'Listen to %s live: a %s station based in %s broadcasting in %s. Free one-tap online listening, no sign-up.' % (n, cat.lower(), city, langs))
 
 for lang in LANGS:
     for key, g in GUIDES.items():
