@@ -103,6 +103,16 @@ if os.path.exists(FREQ_PATH):
     try: FREQ = json.load(open(FREQ_PATH, encoding='utf8'))
     except Exception: pass
 
+HACA_URL = 'https://www.haca.ma/sites/default/files/upload/VF_Fr%C3%A9quences%20des%20services%20radiophoniques%20%C3%A9dit%C3%A9s%20par%20les%20op%C3%A9rateurs%20Priv%C3%A9s_FM_20%2010%202023.pdf'
+HACA_NOTE = {'ar': 'المصدر: <a href="%s" rel="noopener" target="_blank">جدول الهيئة العليا للاتصال السمعي البصري (HACA)</a>، أكتوبر 2023. قد تتغير الترددات أو تختلف في مدينتك.',
+             'fr': 'Source : <a href="%s" rel="noopener" target="_blank">tableau officiel de la HACA</a> (octobre 2023). Les fréquences peuvent changer ou différer dans votre ville.',
+             'en': 'Source: <a href="%s" rel="noopener" target="_blank">official HACA frequency table</a> (October 2023). Frequencies can change or differ in your city.'}
+
+def freq_of(sid):
+    for e in FREQ.get('entries', []):
+        if e.get('mhz') and e.get('station') == sid: return e
+    return None
+
 def freq_html(lang, sid=None):
     u = UI[lang]
     rows = [e for e in FREQ.get('entries', []) if e.get('mhz') and (sid is None or e.get('station') == sid)]
@@ -116,7 +126,7 @@ def freq_html(lang, sid=None):
         if sid is None: out.append('<td>' + esc(sname(lang, e['station'])) + '</td>')
         city = CITY.get(e.get('city', ''), {}).get(lang, e.get('city', ''))
         out.append('<td>' + esc(city) + '</td><td dir="ltr">' + esc(str(e['mhz'])) + '</td><td dir="ltr">' + esc(e.get('verified', FREQ.get('last_verified', ''))) + '</td></tr>')
-    out.append('</tbody></table>')
+    out.append('</tbody></table><p class="freq-src"><small>' + HACA_NOTE[lang] % HACA_URL + '</small></p>')
     return ''.join(out)
 
 # ------------------------------------------------------------------ station lists
@@ -282,11 +292,23 @@ def station_texts(lang, key):
         return st['ar_h1'], st['ar_mt'], st['ar_md']
     if lang == 'fr':
         mt = 'Écouter ' + n + ' en direct gratuit | Radio Maroc'
-        if len(mt) > 66: mt = 'Écouter ' + n + ' en direct | Radio Maroc'
-        return (n + ' en direct : programmes et écoute gratuite', mt,
-                'Écoutez %s en direct : station %s basée à %s, en %s. Écoute gratuite en un clic sur mobile, sans inscription.' % (n, cat.lower(), city, langs))
-    return (n + ' Live: Listen Online Free, Programs and Info', 'Listen to ' + n + ' Live Online Free | Radio Maroc',
-            'Listen to %s live: a %s station based in %s broadcasting in %s. Free one-tap online listening, no sign-up.' % (n, cat.lower(), city, langs))
+        fe = freq_of(sid); fx = ''
+        if fe:
+            fc = CITY.get(fe['city'], {}).get('fr', fe['city'])
+            cand = 'Écouter %s en direct : %s FM %s | Radio Maroc' % (n, fe['mhz'], fc)
+            if len(cand) <= 68: mt = cand
+            fx = ' Fréquence : %s FM à %s.' % (fe['mhz'], fc)
+        if len(mt) > 68: mt = 'Écouter ' + n + ' en direct | Radio Maroc'
+        return (n + ' en direct : fréquence et écoute gratuite' if fe else n + ' en direct : programmes et écoute gratuite', mt,
+                'Écoutez %s en direct : station %s à %s, en %s.%s Gratuit, sans inscription.' % (n, cat.lower(), city, langs, fx))
+    fe = freq_of(sid); mt = 'Listen to ' + n + ' Live Online Free | Radio Maroc'; fx = ''
+    if fe:
+        fc = CITY.get(fe['city'], {}).get('en', fe['city'])
+        cand = 'Listen to %s Live: %s FM %s | Radio Maroc' % (n, fe['mhz'], fc)
+        if len(cand) <= 68: mt = cand
+        fx = ' FM frequency: %s in %s.' % (fe['mhz'], fc)
+    return (n + (' Live: FM Frequency and Free Online Listening' if fe else ' Live: Listen Online Free, Programs and Info'), mt,
+            'Listen to %s live: a %s station in %s, in %s.%s Free, no sign-up.' % (n, cat.lower(), city, langs, fx))
 
 for lang in LANGS:
     for key, g in GUIDES.items():
@@ -360,6 +382,13 @@ def station_body(lang, key):
      'en': [('How do I listen to %s live?' % n, 'Press “Listen” at the top of this page and the stream starts in your browser, with no account or sign-up. If it does not start, reload the page or see the <a href="%s">guide to stream cut-outs</a> (in Arabic).' % url('fix', lang)),
             ('What is the FM frequency of %s?' % n, 'Frequencies vary from city to city and can change, so we only publish a number once it is verified with an official source. Check the station’s official website or our <a href="%s">guide to frequencies by city</a>. Listening online needs no frequency.' % url('fm-frequencies', lang)),
             ('Which languages does %s broadcast in?' % n, '%s is a station based in %s that broadcasts in %s; our directory files it under “%s”.' % (n, city, langs, cat))]}[lang]
+    fe = freq_of(sid)
+    if fe:
+        fc = CITY.get(fe['city'], {}).get(lang, fe['city'])
+        ans = {'ar': '%s تبث في %s على التردد %s ميغاهرتز FM بحسب جدول الهيئة العليا للاتصال السمعي البصري (HACA). تختلف الترددات من مدينة إلى أخرى، فراجع <a href="%s">دليل الترددات حسب المدينة</a>.' % (n, fc, fe['mhz'], url('fm-frequencies', lang)),
+               'fr': '%s émet à %s sur %s MHz FM, selon le tableau officiel de la HACA. Les fréquences varient d\'une ville à l\'autre : consultez notre <a href="%s">guide des fréquences par ville</a>.' % (n, fc, fe['mhz'], url('fm-frequencies', lang)),
+               'en': '%s broadcasts in %s on %s MHz FM, according to the official HACA table. Frequencies vary from city to city: see our <a href="%s">guide to frequencies by city</a>.' % (n, fc, fe['mhz'], url('fm-frequencies', lang))}[lang]
+        fq[1] = (fq[1][0], ans)
     faq = ''.join('<details class="faq"><summary>%s</summary><p>%s</p></details>' % (q, a) for q, a in fq)
     how = {'ar': '<ul><li><strong>من الهاتف أو الحاسوب:</strong> اضغط «استمع» أعلاه، ولا حاجة إلى حساب.</li><li><strong>في السيارة:</strong> اقرنه بالبلوتوث أو استعمل كابل AUX، أو ابحث عن التردد في مدينتك من <a href="%s">دليل الترددات</a>.</li><li><strong>من خارج المغرب:</strong> معظم المحطات تبث للعالم؛ التفاصيل في <a href="%s">دليل الاستماع أونلاين</a>.</li></ul>',
            'fr': '<ul><li><strong>Sur téléphone ou ordinateur :</strong> appuyez sur « Écouter » ci-dessus, sans compte.</li><li><strong>En voiture :</strong> associez-le en Bluetooth ou utilisez un câble AUX, ou cherchez la fréquence dans votre ville avec le <a href="%s">guide des fréquences</a>.</li><li><strong>Depuis l\'étranger :</strong> la plupart des stations diffusent dans le monde entier ; détails dans le <a href="%s">guide pour écouter en ligne</a>.</li></ul>',

@@ -5,4 +5,5 @@ set -e
 cd "$(dirname "$0")/.."
 rm -rf /tmp/rm-src && mkdir -p /tmp/rm-src && unzip -q tools/source-original.zip -d /tmp/rm-src
 python3 tools/build.py /tmp/rm-src/Raddddddd-main ./site-out
+python3 tools/post.py ./site-out
 python3 tools/qa.py ./site-out

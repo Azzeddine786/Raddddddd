@@ -1,5 +1,83 @@
 {
- "_help": "Add verified FM frequencies here, then run: python3 tools/build.py . ./out . Each entry: station = directory id, city = Arabic city name as in the directory, mhz = number as text, verified = YYYY-MM-DD, source = URL of the official source (not shown on the page). Leave entries empty until a number is verified.",
- "last_verified": "",
- "entries": []
+ "_help": "Verified FM frequencies. station = directory id, city = Arabic city name, mhz = number as text, verified = YYYY-MM-DD, source = official URL. Values were taken from the official HACA table (Oct 2023) and cross-checked against a second public listing; re-verify when HACA publishes a new table.",
+ "last_verified": "2026-12-07",
+ "entries": [
+  {
+   "station": 1,
+   "city": "طنجة",
+   "mhz": "95.3",
+   "verified": "2026-12-07",
+   "source": "https://www.haca.ma/sites/default/files/upload/VF_Fr%C3%A9quences%20des%20services%20radiophoniques%20%C3%A9dit%C3%A9s%20par%20les%20op%C3%A9rateurs%20Priv%C3%A9s_FM_20%2010%202023.pdf"
+  },
+  {
+   "station": 14,
+   "city": "الدار البيضاء",
+   "mhz": "100.3",
+   "verified": "2026-12-07",
+   "source": "https://www.haca.ma/sites/default/files/upload/VF_Fr%C3%A9quences%20des%20services%20radiophoniques%20%C3%A9dit%C3%A9s%20par%20les%20op%C3%A9rateurs%20Priv%C3%A9s_FM_20%2010%202023.pdf"
+  },
+  {
+   "station": 15,
+   "city": "الدار البيضاء",
+   "mhz": "91.2",
+   "verified": "2026-12-07",
+   "source": "https://www.haca.ma/sites/default/files/upload/VF_Fr%C3%A9quences%20des%20services%20radiophoniques%20%C3%A9dit%C3%A9s%20par%20les%20op%C3%A9rateurs%20Priv%C3%A9s_FM_20%2010%202023.pdf"
+  },
+  {
+   "station": 16,
+   "city": "الدار البيضاء",
+   "mhz": "88.2",
+   "verified": "2026-12-07",
+   "source": "https://www.haca.ma/sites/default/files/upload/VF_Fr%C3%A9quences%20des%20services%20radiophoniques%20%C3%A9dit%C3%A9s%20par%20les%20op%C3%A9rateurs%20Priv%C3%A9s_FM_20%2010%202023.pdf"
+  },
+  {
+   "station": 17,
+   "city": "الدار البيضاء",
+   "mhz": "100.8",
+   "verified": "2026-12-07",
+   "source": "https://www.haca.ma/sites/default/files/upload/VF_Fr%C3%A9quences%20des%20services%20radiophoniques%20%C3%A9dit%C3%A9s%20par%20les%20op%C3%A9rateurs%20Priv%C3%A9s_FM_20%2010%202023.pdf"
+  },
+  {
+   "station": 18,
+   "city": "الدار البيضاء",
+   "mhz": "106.0",
+   "verified": "2026-12-07",
+   "source": "https://www.haca.ma/sites/default/files/upload/VF_Fr%C3%A9quences%20des%20services%20radiophoniques%20%C3%A9dit%C3%A9s%20par%20les%20op%C3%A9rateurs%20Priv%C3%A9s_FM_20%2010%202023.pdf"
+  },
+  {
+   "station": 19,
+   "city": "الدار البيضاء",
+   "mhz": "104.3",
+   "verified": "2026-12-07",
+   "source": "https://www.haca.ma/sites/default/files/upload/VF_Fr%C3%A9quences%20des%20services%20radiophoniques%20%C3%A9dit%C3%A9s%20par%20les%20op%C3%A9rateurs%20Priv%C3%A9s_FM_20%2010%202023.pdf"
+  },
+  {
+   "station": 20,
+   "city": "الدار البيضاء",
+   "mhz": "92.5",
+   "verified": "2026-12-07",
+   "source": "https://www.haca.ma/sites/default/files/upload/VF_Fr%C3%A9quences%20des%20services%20radiophoniques%20%C3%A9dit%C3%A9s%20par%20les%20op%C3%A9rateurs%20Priv%C3%A9s_FM_20%2010%202023.pdf"
+  },
+  {
+   "station": 21,
+   "city": "الدار البيضاء",
+   "mhz": "102.1",
+   "verified": "2026-12-07",
+   "source": "https://www.haca.ma/sites/default/files/upload/VF_Fr%C3%A9quences%20des%20services%20radiophoniques%20%C3%A9dit%C3%A9s%20par%20les%20op%C3%A9rateurs%20Priv%C3%A9s_FM_20%2010%202023.pdf"
+  },
+  {
+   "station": 22,
+   "city": "طنجة",
+   "mhz": "105.4",
+   "verified": "2026-12-07",
+   "source": "https://www.haca.ma/sites/default/files/upload/VF_Fr%C3%A9quences%20des%20services%20radiophoniques%20%C3%A9dit%C3%A9s%20par%20les%20op%C3%A9rateurs%20Priv%C3%A9s_FM_20%2010%202023.pdf"
+  },
+  {
+   "station": 24,
+   "city": "الرباط",
+   "mhz": "99.0",
+   "verified": "2026-12-07",
+   "source": "https://www.haca.ma/sites/default/files/upload/VF_Fr%C3%A9quences%20des%20services%20radiophoniques%20%C3%A9dit%C3%A9s%20par%20les%20op%C3%A9rateurs%20Priv%C3%A9s_FM_20%2010%202023.pdf"
+  }
+ ]
 }
