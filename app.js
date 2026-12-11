@@ -143,6 +143,8 @@
   var audio = new Audio();
   audio.preload = 'none';
   var hls = null, currentId = null, hlsPromise = null;
+  var retried = false, logged = null, errLogged = null;
+  function track(ev, id) { try { var st = byId[id]; (window.dataLayer = window.dataLayer || []).push({ event: ev, station_id: id, station_name: st ? st.name : '' }); } catch (e) {} }
   var bar = $('#playerBar'), pName = $('#pName'), pStatus = $('#pStatus'), pDot = $('#pDot'), pLogo = $('#pLogo'), playBtn = $('#playBtn');
   var ICON_PLAY = '<svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>';
   var ICON_PAUSE = '<svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6 4h4v16H6zM14 4h4v16h-4z"/></svg>';
@@ -169,6 +171,7 @@
   }
 
   function fail() {
+    if (errLogged !== currentId) { errLogged = currentId; track('radio_error', currentId); }
     pStatus.textContent = I.unavail;
     pDot.style.background = '#777';
     playBtn.innerHTML = ICON_PLAY;
@@ -180,7 +183,7 @@
     var s = byId[id];
     if (!s) return;
     if (currentId === id && !audio.paused) { audio.pause(); return; }
-    currentId = id;
+    currentId = id; retried = false; logged = null; errLogged = null;
     bar.classList.add('open');
     document.body.classList.add('player-open');
     pName.textContent = s.name;
@@ -235,6 +238,7 @@
   }
 
   audio.addEventListener('playing', function () {
+    if (logged !== currentId) { logged = currentId; track('radio_play', currentId); }
     pStatus.textContent = I.live;
     pDot.style.background = '#4ade80';
     playBtn.innerHTML = ICON_PAUSE;
@@ -245,7 +249,16 @@
     playBtn.innerHTML = ICON_PLAY;
     markPlaying();
   });
-  audio.addEventListener('error', function () { if (currentId && audio.getAttribute('src')) fail(); });
+  audio.addEventListener('error', function () {
+    if (!currentId || !audio.getAttribute('src')) return;
+    if (!retried) {            // one silent reconnect attempt before showing an error
+      retried = true; var rid = currentId;
+      pStatus.textContent = I.loading;
+      setTimeout(function () { if (currentId === rid) { audio.load(); audio.play().catch(fail); } }, 2000);
+      return;
+    }
+    fail();
+  });
 
   playBtn.addEventListener('click', function () {
     if (!currentId) return playStation(1);
