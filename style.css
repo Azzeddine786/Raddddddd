@@ -277,3 +277,5 @@ html[dir=ltr] body{font-family:'IBM Plex Sans Arabic','Segoe UI',system-ui,Arial
 .note-box{background:#f4f2eb;border:1px solid var(--line);border-radius:12px;padding:14px 16px;font-size:15.5px;line-height:1.9;margin:0 0 1rem}
 @media(max-width:860px){.langsw{order:2}}
 @media(max-width:560px){.langsw a{padding:5px 7px;font-size:11px}.top-inner{gap:8px}.tools{gap:6px}.clock{display:none}}
+
+.prose .freq{display:block;max-width:100%;overflow-x:auto}
