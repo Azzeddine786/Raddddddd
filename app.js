@@ -34,16 +34,6 @@
     tick(); setInterval(tick, 20000);
   }
 
-  var cookie = $('#cookieBar');
-  if (cookie && !lsGet('rm_cookie')) {
-    cookie.classList.add('show');
-    $('#cookieOk').addEventListener('click', function () {
-      lsSet('rm_cookie', '1');
-      cookie.classList.remove('show');
-      if (window.__rmPromo) window.__rmPromo();
-    });
-  }
-
   /* ---------- article: reading progress + copy link ---------- */
   var bar2 = $('#progress'), prose = $('.prose');
   if (bar2 && prose) {
@@ -144,7 +134,20 @@
   audio.preload = 'none';
   var hls = null, currentId = null, hlsPromise = null;
   var retried = false, logged = null, errLogged = null;
-  function track(ev, id) { try { var st = byId[id]; (window.dataLayer = window.dataLayer || []).push({ event: ev, station_id: id, station_name: st ? st.name : '' }); } catch (e) {} }
+  var t0 = 0, listenId = null;
+  function track(ev, id, extra) {
+    try {
+      var st = byId[id], p = { station_id: id, station_name: st ? st.name : '', page_language: document.documentElement.lang || 'ar' };
+      for (var k in (extra || {})) p[k] = extra[k];
+      if (window.rmTrack) window.rmTrack(ev, p);   // no-op unless the visitor accepted analytics
+    } catch (e) {}
+  }
+  function flushListen() {
+    if (t0 && listenId) { var s = Math.round((Date.now() - t0) / 1000); t0 = 0; if (s >= 5) track('radio_listen', listenId, { listen_seconds: s }); }
+    t0 = 0;
+  }
+  window.addEventListener('pagehide', flushListen);
+  document.addEventListener('visibilitychange', function () { if (document.visibilityState === 'hidden') { var keep = t0; flushListen(); if (keep && !audio.paused) { t0 = Date.now(); } } });
   var bar = $('#playerBar'), pName = $('#pName'), pStatus = $('#pStatus'), pDot = $('#pDot'), pLogo = $('#pLogo'), playBtn = $('#playBtn');
   var ICON_PLAY = '<svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>';
   var ICON_PAUSE = '<svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6 4h4v16H6zM14 4h4v16h-4z"/></svg>';
@@ -183,6 +186,7 @@
     var s = byId[id];
     if (!s) return;
     if (currentId === id && !audio.paused) { audio.pause(); return; }
+    flushListen(); track('radio_select', id);
     currentId = id; retried = false; logged = null; errLogged = null;
     bar.classList.add('open');
     document.body.classList.add('player-open');
@@ -239,12 +243,14 @@
 
   audio.addEventListener('playing', function () {
     if (logged !== currentId) { logged = currentId; track('radio_play', currentId); }
+    if (!t0) { t0 = Date.now(); listenId = currentId; }
     pStatus.textContent = I.live;
     pDot.style.background = '#4ade80';
     playBtn.innerHTML = ICON_PAUSE;
     markPlaying();
   });
   audio.addEventListener('pause', function () {
+    flushListen();
     if (currentId) pStatus.textContent = I.paused;
     playBtn.innerHTML = ICON_PLAY;
     markPlaying();
@@ -269,7 +275,7 @@
   /* promo banner (home only, once per browser unless dismissed) */
   var promo = $('#promo');
   if (promo && !lsGet('rm_promo')) {
-    window.__rmPromo = function () { if (!(cookie && cookie.classList.contains('show'))) promo.classList.add('show'); };
+    window.__rmPromo = function () { var cb = document.getElementById('rmConsent'); if (!(cb && cb.classList.contains('show'))) promo.classList.add('show'); };
     setTimeout(window.__rmPromo, 2500);
     $('#promoClose').addEventListener('click', function () {
       promo.classList.remove('show');

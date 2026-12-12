@@ -51,18 +51,18 @@
 <nav class="crumbs" aria-label="Fil d'Ariane"><a href="/fr/">Radio Maroc</a> › Politique de cookies</nav>
 <h1>Politique de cookies</h1>
 <div class="prose">
-<p>Dernière mise à jour : 18 novembre 2026</p>
+<p>Dernière mise à jour : 12 décembre 2026</p>
 <p>Cette page explique ce que sont les cookies et les technologies similaires, comment « Radio Maroc » les utilise et comment vous pouvez les contrôler. Elle complète la <a href="/fr/confidentialite">politique de confidentialité</a>.</p>
 <h2>Que sont les cookies ?</h2>
 <p>Ce sont de petits fichiers texte que le navigateur enregistre sur votre appareil lorsque vous visitez un site et qui aident celui-ci à mémoriser vos préférences, à mesurer l'usage ou à afficher des publicités. Il existe aussi des technologies similaires comme le stockage local (localStorage) et les identifiants d'appareil.</p>
 <h2>Qu'utilisons-nous ?</h2>
 <h3>1. Essentiels et préférences (depuis le site lui-même)</h3>
-<ul><li>rm_favs (stockage local) : enregistre la liste de vos stations favorites sur votre appareil uniquement.</li><li>rm_cookie (stockage local) : mémorise votre choix concernant l'avis sur les cookies pour ne pas vous le répéter.</li><li>rm_promo (stockage local) : se souvient que vous avez fermé l'avis sur l'application mobile.</li></ul>
+<ul><li>rm_favs (stockage local) : enregistre la liste de vos stations favorites sur votre appareil uniquement.</li><li>rm_consent (stockage local) : mémorise votre choix (mesure d’audience / publicité) pendant 12 mois pour ne pas vous le redemander.</li><li>rm_promo (stockage local) : se souvient que vous avez fermé l'avis sur l'application mobile.</li></ul>
 <p>Ces éléments ne sont pas envoyés à nos serveurs et ne servent pas à vous suivre.</p>
 <h3>2. Fichiers de tiers</h3>
-<ul><li>Publicités Google AdSense (lorsqu'elles sont activées) : Google et ses partenaires utilisent des cookies et des identifiants pour diffuser et mesurer les annonces et prévenir la fraude, et peuvent personnaliser les annonces selon vos centres d'intérêt.</li><li>Polices et bibliothèques : votre navigateur peut se connecter à des services comme Google Fonts et jsDelivr pour charger des ressources, et ces services peuvent recevoir des données techniques comme l'adresse IP.</li><li>Serveurs de flux : lorsque vous lancez une station, votre appareil se connecte au serveur de la station, qui peut appliquer ses propres politiques.</li></ul>
+<ul><li>Mesure d’audience (Google Analytics et Google Tag Manager), chargée uniquement après votre accord : envoie des événements sur les pages ouvertes et les stations écoutées (nom de la station, durée d’écoute) pour améliorer le site.</li><li>Publicités Google AdSense et partenaires publicitaires, chargées uniquement après votre accord (y compris les notifications push publicitaires sur la page d’accueil) : Google et ses partenaires utilisent des cookies et des identifiants pour diffuser et mesurer les annonces et prévenir la fraude, et peuvent personnaliser les annonces selon vos centres d'intérêt.</li><li>Polices et bibliothèques : votre navigateur peut se connecter à des services comme Google Fonts et jsDelivr pour charger des ressources, et ces services peuvent recevoir des données techniques comme l'adresse IP.</li><li>Serveurs de flux : lorsque vous lancez une station, votre appareil se connecte au serveur de la station, qui peut appliquer ses propres politiques.</li></ul>
 <h2>Consentement</h2>
-<p>Lors de votre première visite, un avis vous informe de l'utilisation de ces technologies. Pour les visiteurs de l'Espace économique européen et du Royaume-Uni, nous nous appuyons, lorsque la publicité est activée, sur un outil de consentement agréé qui vous permet d'accepter, de refuser ou de personnaliser les cookies publicitaires, et vous pouvez modifier votre choix à tout moment.</p>
+<p>Lors de votre première visite, un avis vous permet d’accepter, de refuser ou de personnaliser la mesure d’audience et la publicité. Aucune des deux n’est chargée avant votre choix, et un refus ne vous empêche pas d’écouter les radios. Vous pouvez modifier votre choix à tout moment via le lien « Paramètres des cookies » en bas de chaque page.</p>
 <h2>Comment contrôler les cookies ?</h2>
 <ul><li>Depuis le navigateur : tous les principaux navigateurs permettent de bloquer ou de supprimer les cookies (dans les réglages de confidentialité et de sécurité).</li><li>Supprimer le stockage local : effacez les données du site dans les réglages du navigateur pour retirer vos favoris et préférences.</li><li>Annonces personnalisées : désactivez-les dans les paramètres des annonces Google ou sur aboutads.info.</li></ul>
 <p>Notez que bloquer certains fichiers peut désactiver des fonctions comme l'enregistrement des favoris.</p>
@@ -84,6 +84,7 @@
 <div class="cookie" id="cookieBar" role="dialog" aria-label="Avis sur les cookies"><p>Nous utilisons le stockage local (pour enregistrer vos favoris) et pouvons afficher des publicités tierces qui utilisent des cookies. Consultez la <a href="/fr/cookies">politique de cookies</a> et la <a href="/fr/confidentialite">politique de confidentialité</a>.</p><button id="cookieOk" type="button">D'accord</button></div>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 <script>window.RM_LANG="fr";window.RM_I18N={"loading": "Chargement…", "live": "En direct", "paused": "En pause", "unavail": "Flux indisponible pour le moment", "fail": "Impossible de lire ce flux. Essayez une autre station ou réessayez plus tard.", "playing": "En lecture", "listen": "Écouter", "fav_add": "Ajoutée aux favoris", "fav_del": "Retirée des favoris", "copied": "Lien copié", "brand": "Radio Maroc"};</script>
-<script src="/app.js?v=992b06e707" defer></script>
+<script src="/consent.js?v=9201f9f6f6" defer></script>
+<script src="/app.js?v=1fd0fb5a15" defer></script>
 </body>
 </html>
