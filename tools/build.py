@@ -108,7 +108,7 @@ def m_cover(arg, lang):
     for p, k in rows:
         n = F.STATS[k][1] or F.count(k)
         name = x['snrt4'] if k == 'nationale' else svc_html(k, lang)
-        out += '<li><span class="cv-n">%s</span><span class="cv-b" aria-hidden="true"><i style="width:%d%%"></i></span><span class="cv-v">%s</span></li>' % (name, round(p / mx * 100), x['cov_v'].replace('{p}', (('%.1f' % (p / 1e6)).replace('.', ',') if lang == 'fr' else '%.1f' % (p / 1e6))).replace('{n}', x['many'] if k == 'nationale' else str(n)))
+        out += '<li><span class="cv-n">%s</span><span class="cv-b" aria-hidden="true"><i style="width:%d%%"></i></span><span class="cv-v">%s</span></li>' % (name, round(p / mx * 100), x['cov_v'].replace('{p}', (('%.1f' % (p / 1e6)).replace('.', ',') if lang == 'fr' else '%.1f' % (p / 1e6))).replace(x['cov_n'], x['many'] if k == 'nationale' else '%d ترددات' % n if lang == 'ar' and 3 <= n % 100 <= 10 else x['cov_n'].replace('{n}', str(n))))
     return '<ul class="cover">%s</ul><p class="freq-src">%s</p>' % (out, x['cov_src'].replace('{u}', F.URL_STATS))
 def m_timeline(arg, lang):
     ev = [(d, t[N.LI[lang]]) for d, t in TIMELINE]
