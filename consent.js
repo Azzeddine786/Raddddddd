@@ -3,13 +3,13 @@
    Core features (radio player, favourites in localStorage) never depend on consent. */
 (function () {
   'use strict';
-  var GTM_ID = 'GTM-MWW4PWDM', GA_ID = 'G-R5JGW5G4PD', ADS_CLIENT = 'ca-pub-6369463662612526', WPADM_ID = '473321';
+  var GTM_ID = 'GTM-MWW4PWDM', GA_ID = 'G-R5JGW5G4PD', ADS_CLIENT = 'ca-pub-6369463662612526';
   var KEY = 'rm_consent', MAX_AGE = 365 * 24 * 3600 * 1000;
   var lang = (document.documentElement.lang || 'ar').slice(0, 2);
   var TXT = {
-    ar: { t: 'خصوصيتك', p: 'نستعمل التخزين المحلي لحفظ مفضلتك (ضروري). وبموافقتك نستعمل أيضاً ملفات قياس الزيارات (Google Analytics) وملفات الإعلانات. يمكنك القبول أو الرفض أو الاختيار، وتغيير قرارك في أي وقت من «إعدادات الكوكيز» أسفل الصفحة.', acc: 'قبول الكل', rej: 'رفض الكل', set: 'تخصيص', save: 'حفظ اختياري', nec: 'ضرورية: حفظ المفضلة وتشغيل الموقع (دائماً مفعّلة)', an: 'قياس الزيارات (Google Analytics): يساعدنا على معرفة المحطات والصفحات المفيدة', ad: 'الإعلانات (Google AdSense وشركاء إعلانيون): تموّل الموقع، وقد تستعمل ملفات تعريف ارتباط', more: 'سياسة الكوكيز', link: 'إعدادات الكوكيز', close: 'إغلاق' },
-    fr: { t: 'Votre vie privée', p: 'Nous utilisons le stockage local pour garder vos favoris (nécessaire). Avec votre accord, nous utilisons aussi la mesure d’audience (Google Analytics) et la publicité. Vous pouvez accepter, refuser ou personnaliser, et changer d’avis à tout moment via « Paramètres des cookies » en bas de page.', acc: 'Tout accepter', rej: 'Tout refuser', set: 'Personnaliser', save: 'Enregistrer mon choix', nec: 'Nécessaires : favoris et fonctionnement du site (toujours actifs)', an: 'Mesure d’audience (Google Analytics) : nous aide à savoir quelles stations et pages sont utiles', ad: 'Publicité (Google AdSense et partenaires) : finance le site, peut utiliser des cookies', more: 'Politique de cookies', link: 'Paramètres des cookies', close: 'Fermer' },
-    en: { t: 'Your privacy', p: 'We use local storage to remember your favourites (necessary). With your consent we also use audience measurement (Google Analytics) and advertising. You can accept, reject or customise, and change your mind any time via “Cookie settings” at the bottom of the page.', acc: 'Accept all', rej: 'Reject all', set: 'Customise', save: 'Save my choice', nec: 'Necessary: favourites and site operation (always on)', an: 'Audience measurement (Google Analytics): helps us see which stations and pages are useful', ad: 'Advertising (Google AdSense and partners): funds the site, may use cookies', more: 'Cookie policy', link: 'Cookie settings', close: 'Close' }
+    ar: { t: 'خصوصيتك', p: 'نستعمل التخزين المحلي لحفظ مفضلتك (ضروري). وبموافقتك نستعمل أيضاً ملفات قياس الزيارات (Google Analytics) وملفات الإعلانات. يمكنك القبول أو الرفض أو الاختيار، وتغيير قرارك في أي وقت من «إعدادات الكوكيز» أسفل الصفحة.', acc: 'قبول الكل', rej: 'رفض الكل', set: 'تخصيص', save: 'حفظ اختياري', nec: 'ضرورية: حفظ المفضلة وتشغيل الموقع (دائماً مفعّلة)', an: 'قياس الزيارات (Google Analytics): يساعدنا على معرفة المحطات والصفحات المفيدة', ad: 'الإعلانات (Google AdSense): تموّل الموقع، وقد تستعمل ملفات تعريف ارتباط', more: 'سياسة الكوكيز', link: 'إعدادات الكوكيز', close: 'إغلاق' },
+    fr: { t: 'Votre vie privée', p: 'Nous utilisons le stockage local pour garder vos favoris (nécessaire). Avec votre accord, nous utilisons aussi la mesure d’audience (Google Analytics) et la publicité. Vous pouvez accepter, refuser ou personnaliser, et changer d’avis à tout moment via « Paramètres des cookies » en bas de page.', acc: 'Tout accepter', rej: 'Tout refuser', set: 'Personnaliser', save: 'Enregistrer mon choix', nec: 'Nécessaires : favoris et fonctionnement du site (toujours actifs)', an: 'Mesure d’audience (Google Analytics) : nous aide à savoir quelles stations et pages sont utiles', ad: 'Publicité (Google AdSense) : finance le site, peut utiliser des cookies', more: 'Politique de cookies', link: 'Paramètres des cookies', close: 'Fermer' },
+    en: { t: 'Your privacy', p: 'We use local storage to remember your favourites (necessary). With your consent we also use audience measurement (Google Analytics) and advertising. You can accept, reject or customise, and change your mind any time via “Cookie settings” at the bottom of the page.', acc: 'Accept all', rej: 'Reject all', set: 'Customise', save: 'Save my choice', nec: 'Necessary: favourites and site operation (always on)', an: 'Audience measurement (Google Analytics): helps us see which stations and pages are useful', ad: 'Advertising (Google AdSense): funds the site, may use cookies', more: 'Cookie policy', link: 'Cookie settings', close: 'Close' }
   };
   var T = TXT[lang] || TXT.ar;
   var COOKIES_URL = lang === 'fr' ? '/fr/cookies' : lang === 'en' ? '/en/cookies' : '/cookies';
@@ -20,6 +20,8 @@
   gtag('consent', 'default', { ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'denied', wait_for_update: 500 });
 
   var state = { a: 0, d: 0 }, loaded = { a: 0, d: 0 };
+  /* Older versions of the site installed a third-party push-notification worker. Remove it for returning visitors. */
+  if ('serviceWorker' in navigator && navigator.serviceWorker.getRegistrations) navigator.serviceWorker.getRegistrations().then(function (rs) { rs.forEach(function (r) { r.unregister(); }); }).catch(function () {});
   function read() { try { var c = JSON.parse(localStorage.getItem(KEY)); if (c && c.v === 1 && Date.now() - c.t < MAX_AGE) return c; } catch (e) {} return null; }
   function write(a, d) { try { localStorage.setItem(KEY, JSON.stringify({ v: 1, a: a, d: d, t: Date.now() })); } catch (e) {} }
   function script(src, attrs) { var s = document.createElement('script'); s.async = true; s.src = src; for (var k in (attrs || {})) s.setAttribute(k, attrs[k]); document.head.appendChild(s); return s; }
@@ -33,11 +35,6 @@
   function loadAds() {
     if (loaded.d) return; loaded.d = 1;
     script('https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=' + ADS_CLIENT, { crossorigin: 'anonymous' });
-    script('https://js.wpadmngr.com/static/adManager.js', { 'data-admpid': WPADM_ID });
-    var p = location.pathname.replace(/\/index\.html$/, '');
-    if ('serviceWorker' in navigator && (p === '' || p === '/' || p === '/fr' || p === '/fr/' || p === '/en' || p === '/en/')) {
-      try { navigator.serviceWorker.register('/sw.js'); } catch (e) {}
-    }
   }
   function apply(a, d, initial) {
     var downgrade = !initial && ((state.a && !a) || (state.d && !d));
@@ -76,7 +73,7 @@
       var a = e.target.getAttribute && e.target.getAttribute('data-a'); if (!a) return;
       if (a === 'all') choose(1, 1); else if (a === 'none') choose(0, 0);
       else if (a === 'set') openSet(); else if (a === 'save') choose(set.querySelector('#rmcA').checked ? 1 : 0, set.querySelector('#rmcD').checked ? 1 : 0);
-      else if (a === 'close') set.classList.remove('show');
+      else if (a === 'close') { set.classList.remove('show'); if (!read()) box.classList.add('show'); }
     }
     box.addEventListener('click', act); set.addEventListener('click', act);
     document.addEventListener('keydown', function (e) { if (e.key === 'Escape') set.classList.remove('show'); });

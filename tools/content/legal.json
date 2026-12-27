@@ -1,0 +1,142 @@
+{
+ "about": {
+  "ar": {
+   "slug": "about",
+   "mt": "من نحن | راديو المغرب، دليل مستقل للإذاعات المغربية",
+   "desc": "تعرّف على راديو المغرب: دليل تحريري مستقل للإذاعات المغربية، رسالتنا، منهجنا في اختيار المحطات والتحقق منها، وسياسة التصحيح والشفافية.",
+   "h1": "من نحن"
+  },
+  "fr": {
+   "slug": "a-propos",
+   "mt": "À propos de Radio Maroc | Radio Maroc",
+   "desc": "Radio Maroc est un guide indépendant des radios marocaines : notre mission, notre démarche éditoriale et notre politique de correction.",
+   "h1": "À propos de Radio Maroc"
+  },
+  "en": {
+   "slug": "about",
+   "mt": "About Radio Maroc | Radio Maroc",
+   "desc": "Radio Maroc is an independent directory of Moroccan radio: our mission, editorial approach and corrections policy.",
+   "h1": "About Radio Maroc"
+  }
+ },
+ "contact": {
+  "ar": {
+   "slug": "contact",
+   "mt": "اتصل بنا | راديو المغرب",
+   "desc": "تواصل مع فريق راديو المغرب لاقتراح محطة، أو الإبلاغ عن رابط لا يعمل، أو طلب تصحيح أو إزالة محتوى أو الاستفسار عن الخصوصية.",
+   "h1": "اتصل بنا"
+  },
+  "fr": {
+   "slug": "contact",
+   "mt": "Nous contacter | Radio Maroc",
+   "desc": "Contactez Radio Maroc : proposer une station, signaler un lien cassé, corriger une information ou poser une question.",
+   "h1": "Nous contacter"
+  },
+  "en": {
+   "slug": "contact",
+   "mt": "Contact Us | Radio Maroc",
+   "desc": "Contact Radio Maroc: suggest a station, report a broken link, correct a detail or ask a question.",
+   "h1": "Contact Us"
+  }
+ },
+ "privacy": {
+  "ar": {
+   "slug": "privacy",
+   "mt": "سياسة الخصوصية | راديو المغرب",
+   "desc": "تعرّف على كيفية تعامل راديو المغرب مع بياناتك: ما نجمعه، وملفات الارتباط، وإعلانات Google، وحقوقك وفق اللائحة الأوروبية والقانون المغربي 09-08.",
+   "h1": "سياسة الخصوصية"
+  },
+  "fr": {
+   "slug": "confidentialite",
+   "mt": "Politique de confidentialité | Radio Maroc",
+   "desc": "Quelles données Radio Maroc peut traiter, pourquoi, avec qui elles sont partagées et comment les contrôler (RGPD et loi marocaine 09-08).",
+   "h1": "Politique de confidentialité"
+  },
+  "en": {
+   "slug": "privacy",
+   "mt": "Privacy Policy | Radio Maroc",
+   "desc": "What data Radio Maroc may process, why, who it is shared with and how you can control it (GDPR and Moroccan Law 09-08).",
+   "h1": "Privacy Policy"
+  }
+ },
+ "terms": {
+  "ar": {
+   "slug": "terms",
+   "mt": "شروط الاستخدام | راديو المغرب",
+   "desc": "الشروط التي تحكم استخدام موقع راديو المغرب: طبيعة الخدمة، الاستخدام المقبول، الملكية الفكرية، الروابط الخارجية وحدود المسؤولية.",
+   "h1": "شروط الاستخدام"
+  },
+  "fr": {
+   "slug": "conditions-utilisation",
+   "mt": "Conditions d'utilisation | Radio Maroc",
+   "desc": "Conditions d'utilisation du site Radio Maroc : nature du service, usage acceptable, propriété intellectuelle et responsabilité.",
+   "h1": "Conditions d'utilisation"
+  },
+  "en": {
+   "slug": "terms",
+   "mt": "Terms of Use | Radio Maroc",
+   "desc": "Terms of use of the Radio Maroc website: nature of the service, acceptable use, intellectual property and liability.",
+   "h1": "Terms of Use"
+  }
+ },
+ "disclaimer": {
+  "ar": {
+   "slug": "disclaimer",
+   "mt": "إخلاء المسؤولية | راديو المغرب",
+   "desc": "إخلاء مسؤولية موقع راديو المغرب: استقلالية الدليل، ملكية المحطات والعلامات، توفر البث، دقة المعلومات والروابط الخارجية والإعلانات.",
+   "h1": "إخلاء المسؤولية"
+  },
+  "fr": {
+   "slug": "avertissement",
+   "mt": "Avertissement | Radio Maroc",
+   "desc": "Avertissement de Radio Maroc : site indépendant et non officiel, droits des stations, disponibilité des flux et exactitude des informations.",
+   "h1": "Avertissement"
+  },
+  "en": {
+   "slug": "disclaimer",
+   "mt": "Disclaimer | Radio Maroc",
+   "desc": "Radio Maroc disclaimer: an independent, unofficial site, station rights, stream availability and accuracy of information.",
+   "h1": "Disclaimer"
+  }
+ },
+ "cookies": {
+  "ar": {
+   "slug": "cookies",
+   "mt": "سياسة ملفات تعريف الارتباط (الكوكيز) | راديو المغرب",
+   "desc": "ما هي ملفات تعريف الارتباط التي يستعملها راديو المغرب، ولماذا، وكيف تتحكم فيها أو تحذفها من متصفحك، بما في ذلك ملفات إعلانات Google.",
+   "h1": "سياسة ملفات تعريف الارتباط"
+  },
+  "fr": {
+   "slug": "cookies",
+   "mt": "Politique de cookies | Radio Maroc",
+   "desc": "Ce que sont les cookies, comment Radio Maroc les utilise et comment les contrôler.",
+   "h1": "Politique de cookies"
+  },
+  "en": {
+   "slug": "cookies",
+   "mt": "Cookie Policy | Radio Maroc",
+   "desc": "What cookies are, how Radio Maroc uses them and how you can control them.",
+   "h1": "Cookie Policy"
+  }
+ },
+ "copyright": {
+  "ar": {
+   "slug": "copyright",
+   "mt": "حقوق النشر وطلبات الإزالة | راديو المغرب",
+   "desc": "ما يملكه موقع راديو المغرب وما لا يملكه، وكيف يصل البث إلى الموقع، والخطوات التي تتبعها المحطات وأصحاب الحقوق لطلب تعديل أو إزالة.",
+   "h1": "حقوق النشر وطلبات أصحاب الحقوق"
+  },
+  "fr": {
+   "slug": "droits-auteur",
+   "mt": "Droits d’auteur et demandes de retrait | Radio Maroc",
+   "desc": "Ce qui appartient à Radio Maroc et ce qui ne lui appartient pas, comment les flux arrivent sur le site, et comment demander une correction ou un retrait.",
+   "h1": "Droits d’auteur et demandes des titulaires"
+  },
+  "en": {
+   "slug": "copyright",
+   "mt": "Copyright and Removal Requests | Radio Maroc",
+   "desc": "What belongs to Radio Maroc and what does not, how streams reach the site, and the steps for stations and rights holders to request a change or removal.",
+   "h1": "Copyright and rights-holder requests"
+  }
+ }
+}

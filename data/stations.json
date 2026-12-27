@@ -1,0 +1,748 @@
+{
+ "_help": "status: live = has a player button; fm = no usable web stream, FM frequencies shown; off = hidden. checked = last date the stream was heard playing in a browser. service = key in frequencies.json",
+ "stations": [
+  {
+   "id": 1,
+   "name": "Medi 1 Radio",
+   "init": "M1",
+   "stream": "https://cdn.live.easybroadcast.io/live/83_medi1radio-maghreb_8s9i4bn/playlist.m3u8",
+   "logo": "https://raw.githubusercontent.com/Azzeddine786/Radiomoroco/refs/heads/main/Medi1radio.jpg",
+   "cat": "أخبار",
+   "lang": [
+    "عربية",
+    "فرنسية"
+   ],
+   "city": "طنجة",
+   "service": "medi1",
+   "status": "live",
+   "checked": "2026-12-27"
+  },
+  {
+   "id": 2,
+   "name": "Medi 1 Andalouse",
+   "init": "AND",
+   "stream": "https://cdn.live.easybroadcast.io/medi1radio/Andalouse",
+   "logo": "https://bridge.medi1.com/images/webradios/new/andalouse.jpg?123",
+   "cat": "موسيقى",
+   "lang": [
+    "عربية"
+   ],
+   "city": "طنجة",
+   "service": null,
+   "status": "live",
+   "checked": null
+  },
+  {
+   "id": 3,
+   "name": "Medi 1 Soufi",
+   "init": "SOU",
+   "stream": "https://cdn.live.easybroadcast.io/medi1radio/Soufi",
+   "logo": "https://bridge.medi1.com/images/webradios/new/soufi.jpg?123",
+   "cat": "دينية",
+   "lang": [
+    "عربية"
+   ],
+   "city": "طنجة",
+   "service": null,
+   "status": "live",
+   "checked": null
+  },
+  {
+   "id": 4,
+   "name": "Medi 1 Nayda",
+   "init": "NAY",
+   "stream": "https://cdn.live.easybroadcast.io/medi1radio/Nayda",
+   "logo": "https://bridge.medi1.com/images/webradios/new/nayda.jpg?123",
+   "cat": "موسيقى",
+   "lang": [
+    "عربية"
+   ],
+   "city": "طنجة",
+   "service": null,
+   "status": "live",
+   "checked": null
+  },
+  {
+   "id": 5,
+   "name": "Medi 1 Tarab",
+   "init": "TAR",
+   "stream": "https://cdn.live.easybroadcast.io/medi1radio/Tarab",
+   "logo": "https://bridge.medi1.com/images/webradios/new/tarab.jpg?123",
+   "cat": "موسيقى",
+   "lang": [
+    "عربية"
+   ],
+   "city": "طنجة",
+   "service": null,
+   "status": "live",
+   "checked": null
+  },
+  {
+   "id": 6,
+   "name": "Medi 1 Classique",
+   "init": "CLA",
+   "stream": "https://cdn.live.easybroadcast.io/medi1radio/Classique",
+   "logo": "https://bridge.medi1.com/images/webradios/new/classique.jpg?123",
+   "cat": "موسيقى",
+   "lang": [
+    "عربية"
+   ],
+   "city": "طنجة",
+   "service": null,
+   "status": "live",
+   "checked": null
+  },
+  {
+   "id": 7,
+   "name": "Medi 1 Acoustic",
+   "init": "ACO",
+   "stream": "https://cdn.live.easybroadcast.io/medi1radio/Acoustic",
+   "logo": "https://bridge.medi1.com/images/webradios/new/acoustic.jpg?123",
+   "cat": "موسيقى",
+   "lang": [
+    "عربية"
+   ],
+   "city": "طنجة",
+   "service": null,
+   "status": "live",
+   "checked": null
+  },
+  {
+   "id": 8,
+   "name": "Medi 1 Latino",
+   "init": "LAT",
+   "stream": "https://cdn.live.easybroadcast.io/medi1radio/Latino",
+   "logo": "https://bridge.medi1.com/images/webradios/new/latino.jpg?123",
+   "cat": "موسيقى",
+   "lang": [
+    "عربية"
+   ],
+   "city": "طنجة",
+   "service": null,
+   "status": "live",
+   "checked": null
+  },
+  {
+   "id": 9,
+   "name": "Medi 1 Lounge",
+   "init": "LOU",
+   "stream": "https://cdn.live.easybroadcast.io/medi1radio/Lounge",
+   "logo": "https://bridge.medi1.com/images/webradios/new/lounge.jpg?123",
+   "cat": "موسيقى",
+   "lang": [
+    "عربية"
+   ],
+   "city": "طنجة",
+   "service": null,
+   "status": "live",
+   "checked": null
+  },
+  {
+   "id": 10,
+   "name": "Medi 1 Hits",
+   "init": "HIT",
+   "stream": "https://cdn.live.easybroadcast.io/medi1radio/Hits",
+   "logo": "https://bridge.medi1.com/images/webradios/new/hits.jpg?123",
+   "cat": "موسيقى",
+   "lang": [
+    "عربية"
+   ],
+   "city": "طنجة",
+   "service": null,
+   "status": "live",
+   "checked": null
+  },
+  {
+   "id": 11,
+   "name": "Medi 1 Jazz",
+   "init": "JAZ",
+   "stream": "https://cdn.live.easybroadcast.io/medi1radio/Jazz",
+   "logo": "https://bridge.medi1.com/images/webradios/new/jazz.jpg?123",
+   "cat": "موسيقى",
+   "lang": [
+    "عربية"
+   ],
+   "city": "طنجة",
+   "service": null,
+   "status": "live",
+   "checked": null
+  },
+  {
+   "id": 12,
+   "name": "Medi 1 Française",
+   "init": "FRA",
+   "stream": "https://cdn.live.easybroadcast.io/medi1radio/Francaise",
+   "logo": "https://bridge.medi1.com/images/webradios/new/chanson%20fran%C3%A7aise.jpg?123",
+   "cat": "موسيقى",
+   "lang": [
+    "فرنسية"
+   ],
+   "city": "طنجة",
+   "service": null,
+   "status": "live",
+   "checked": null
+  },
+  {
+   "id": 13,
+   "name": "Medi 1 DJ",
+   "init": "DJ",
+   "stream": "https://cdn.live.easybroadcast.io/medi1radio/Dj",
+   "logo": "https://bridge.medi1.com/images/webradios/new/dj.jpg?123",
+   "cat": "موسيقى",
+   "lang": [
+    "عربية"
+   ],
+   "city": "طنجة",
+   "service": null,
+   "status": "live",
+   "checked": null
+  },
+  {
+   "id": 14,
+   "name": "Hit Radio",
+   "init": "HIT",
+   "stream": "https://hitradio-maroc.ice.infomaniak.ch/hitradio-maroc-128.mp3",
+   "logo": "https://raw.githubusercontent.com/Azzeddine786/Radiomoroco/refs/heads/main/Hit%20Radio.png",
+   "cat": "موسيقى",
+   "lang": [
+    "عربية",
+    "فرنسية"
+   ],
+   "city": "الرباط",
+   "service": "hit",
+   "status": "live",
+   "checked": "2026-12-27"
+  },
+  {
+   "id": 15,
+   "name": "Radio Mars",
+   "init": "MARS",
+   "stream": "https://radiomars.ice.infomaniak.ch/radiomars-128.mp3",
+   "logo": "https://raw.githubusercontent.com/Azzeddine786/Radiomoroco/refs/heads/main/Radio%20Mars.jpg",
+   "cat": "رياضة",
+   "lang": [
+    "عربية",
+    "فرنسية"
+   ],
+   "city": "الدار البيضاء",
+   "service": "mars",
+   "status": "live",
+   "checked": "2026-12-27"
+  },
+  {
+   "id": 16,
+   "name": "Med Radio",
+   "init": "MED",
+   "stream": "https://medradio.ice.infomaniak.ch/medradio-128.mp3",
+   "logo": "",
+   "cat": "مجتمع",
+   "lang": [
+    "عربية",
+    "فرنسية"
+   ],
+   "city": "الدار البيضاء",
+   "service": "medradio",
+   "status": "live",
+   "checked": "2026-12-27"
+  },
+  {
+   "id": 17,
+   "name": "Chada FM",
+   "init": "CHD",
+   "stream": "https://edge19.vedge.infomaniak.com/livecast/ik:chadatv/chunklist_w2053981091.m3u8",
+   "logo": "",
+   "cat": "مجتمع",
+   "lang": [
+    "عربية",
+    "دارجة"
+   ],
+   "city": "الدار البيضاء",
+   "service": "chada",
+   "status": "live",
+   "checked": "2026-12-27"
+  },
+  {
+   "id": 18,
+   "name": "MFM Radio",
+   "init": "MFM",
+   "stream": "https://a5.asurahosting.com:7980/radio.mp3",
+   "logo": "",
+   "cat": "مجتمع",
+   "lang": [
+    "عربية",
+    "دارجة"
+   ],
+   "city": "الدار البيضاء",
+   "service": "mfm",
+   "status": "live",
+   "checked": null
+  },
+  {
+   "id": 19,
+   "name": "Radio Aswat",
+   "init": "ASW",
+   "stream": "https://aswat.ice.infomaniak.ch/aswat-high.mp3",
+   "logo": "",
+   "cat": "مجتمع",
+   "lang": [
+    "عربية",
+    "دارجة"
+   ],
+   "city": "الدار البيضاء",
+   "service": "aswat",
+   "status": "live",
+   "checked": "2026-12-27"
+  },
+  {
+   "id": 20,
+   "name": "Atlantic Radio",
+   "init": "ATL",
+   "stream": "https://atlantic-sonic.nindohost.net:9300/stream/1/.mp3",
+   "logo": "",
+   "cat": "أخبار",
+   "lang": [
+    "فرنسية",
+    "دارجة"
+   ],
+   "city": "الدار البيضاء",
+   "service": "atlantic",
+   "status": "live",
+   "checked": null
+  },
+  {
+   "id": 21,
+   "name": "Medina FM",
+   "init": "MED",
+   "stream": "https://medinafm.ice.infomaniak.ch/medinafm-64.mp3",
+   "logo": "",
+   "cat": "مجتمع",
+   "lang": [
+    "عربية",
+    "دارجة"
+   ],
+   "city": "الرباط",
+   "service": "medina",
+   "status": "live",
+   "checked": "2026-12-27"
+  },
+  {
+   "id": 22,
+   "name": "Cap Radio",
+   "init": "CAP",
+   "stream": "https://listen.radioking.com/radio/710810/stream/776360",
+   "logo": "",
+   "cat": "جهوية",
+   "lang": [
+    "عربية",
+    "دارجة"
+   ],
+   "city": "طنجة",
+   "service": "cap",
+   "status": "live",
+   "checked": "2026-12-27"
+  },
+  {
+   "id": 23,
+   "name": "Radio Quran",
+   "init": "QR",
+   "stream": "http://s2.voscast.com:12312/;.mp3",
+   "logo": "",
+   "cat": "دينية",
+   "lang": [
+    "عربية"
+   ],
+   "city": "الرباط",
+   "service": "coran",
+   "status": "fm",
+   "checked": null,
+   "note": "Only an http:// stream was on file; browsers block it on an https:// site."
+  },
+  {
+   "id": 24,
+   "name": "URADIO",
+   "init": "URA",
+   "stream": "https://uradio-aac.ice.infomaniak.ch/uradio.aac",
+   "logo": "",
+   "cat": "موسيقى",
+   "lang": [
+    "عربية",
+    "فرنسية"
+   ],
+   "city": "الرباط",
+   "service": "uradio",
+   "status": "live",
+   "checked": "2026-12-27"
+  },
+  {
+   "id": 25,
+   "name": "Radio 2M",
+   "init": "2M",
+   "stream": "https://d3ctxlq1ktw2nl.cloudfront.net/staging/2021-4-26/401b5514-f59f-7e6c-e5b6-fd72f9a5ade0.mp3",
+   "logo": "",
+   "cat": "وطنية",
+   "lang": [
+    "عربية",
+    "فرنسية"
+   ],
+   "city": "الدار البيضاء",
+   "service": "2m",
+   "status": "fm",
+   "checked": null,
+   "note": "The address on file was a fixed MP3 recording from April 2021, not a live stream."
+  },
+  {
+   "id": 26,
+   "name": "Zine Bladi",
+   "init": "ZB",
+   "stream": "https://asmaki.ma:8000/radio.mp3",
+   "logo": "https://raw.githubusercontent.com/Azzeddine786/Radiomoroco/main/zine%20bladi.png",
+   "cat": "دينية",
+   "lang": [
+    "عربية"
+   ],
+   "city": "الرباط",
+   "service": null,
+   "status": "live",
+   "checked": null
+  },
+  {
+   "id": 27,
+   "name": "Radio Yabiladi",
+   "init": "YAB",
+   "stream": "http://media.yabiladi.com:8000/stream",
+   "logo": "",
+   "cat": "موسيقى",
+   "lang": [
+    "عربية",
+    "فرنسية"
+   ],
+   "city": "الرباط",
+   "service": null,
+   "status": "off",
+   "checked": null,
+   "note": "Only an http:// stream was on file; browsers block it on an https:// site. Hidden until a secure address is available."
+  },
+  {
+   "id": 28,
+   "name": "Radio Atbir",
+   "init": "ATB",
+   "stream": "https://radioatbir.radioca.st/stream",
+   "logo": "",
+   "cat": "موسيقى",
+   "lang": [
+    "عربية",
+    "أمازيغية"
+   ],
+   "city": "الرباط",
+   "service": null,
+   "status": "live",
+   "checked": null
+  },
+  {
+   "id": 29,
+   "name": "Radio Plus",
+   "init": "PLS",
+   "stream": "https://radioplus.ice.infomaniak.ch/radioplus-high.mp3",
+   "logo": "",
+   "cat": "موسيقى",
+   "lang": [
+    "عربية",
+    "فرنسية"
+   ],
+   "city": "الدار البيضاء",
+   "service": "plus",
+   "status": "fm",
+   "checked": null,
+   "note": "The stream server answered with an HTTP error on 2026-12-27."
+  },
+  {
+   "id": 30,
+   "name": "Skyrock Casablanca",
+   "init": "SKY",
+   "stream": "https://icecast.skyrock.net/s/casa_aac_128k?tvr_name=radiofr&tvr_section1=64aac",
+   "logo": "https://raw.githubusercontent.com/Azzeddine786/Radiomoroco/main/skyrockcasablanca.webp",
+   "cat": "موسيقى",
+   "lang": [
+    "فرنسية"
+   ],
+   "city": "الدار البيضاء",
+   "service": null,
+   "status": "live",
+   "checked": "2026-12-27"
+  },
+  {
+   "id": 31,
+   "name": "Monte Carlo Doualiya",
+   "init": "MCD",
+   "stream": "https://montecarlodoualiya128k.ice.infomaniak.ch/mc-doualiya.mp3",
+   "logo": "",
+   "cat": "أخبار",
+   "lang": [
+    "عربية"
+   ],
+   "city": "باريس",
+   "service": null,
+   "status": "live",
+   "checked": "2026-12-27",
+   "note": "The stream filed as \"Radio Sawa\" was in fact mc-doualiya.mp3 (Monte Carlo Doualiya)."
+  },
+  {
+   "id": 32,
+   "name": "Rim Radio",
+   "init": "RIM",
+   "stream": "https://streaming.rimradio.ma/live.mp3",
+   "logo": "https://raw.githubusercontent.com/Azzeddine786/Radiomoroco/main/Radio-Rim-logo.png",
+   "cat": "أخبار",
+   "lang": [
+    "عربية"
+   ],
+   "city": "الرباط",
+   "service": null,
+   "status": "live",
+   "checked": "2026-12-27"
+  },
+  {
+   "id": 33,
+   "name": "Radio Tangermed",
+   "init": "TNG",
+   "stream": "https://radiotangermed-22.ice.infomaniak.ch/radiotangermed-22-128.mp3",
+   "logo": "https://raw.githubusercontent.com/Azzeddine786/Radiomoroco/main/radiotangermed.png",
+   "cat": "جهوية",
+   "lang": [
+    "عربية",
+    "فرنسية"
+   ],
+   "city": "طنجة",
+   "service": null,
+   "status": "live",
+   "checked": null
+  },
+  {
+   "id": 34,
+   "name": "Radio Azawan",
+   "init": "AZA",
+   "stream": "https://az-maroc.ice.infomaniak.ch/az-maroc-128.mp3",
+   "logo": "https://raw.githubusercontent.com/Azzeddine786/Radiomoroco/main/radio_azawan_logo.jpeg",
+   "cat": "موسيقى",
+   "lang": [
+    "أمازيغية",
+    "حسانية",
+    "دارجة"
+   ],
+   "city": "الرباط",
+   "service": "azawan",
+   "status": "live",
+   "checked": "2026-12-27"
+  },
+  {
+   "id": 35,
+   "name": "أضواء FM",
+   "init": "ADW",
+   "stream": "https://stream.zeno.fm/5bxh2nh0x1zuv",
+   "logo": "https://adwaafm.com/wp-content/uploads/2023/11/adwaalogo.png",
+   "cat": "موسيقى",
+   "lang": [
+    "عربية"
+   ],
+   "city": "الرباط",
+   "service": null,
+   "status": "live",
+   "checked": "2026-12-27"
+  },
+  {
+   "id": 36,
+   "name": "أضواء FM 2",
+   "init": "AD2",
+   "stream": "https://stream.zeno.fm/vrrtqsh0x1zuv",
+   "logo": "",
+   "cat": "موسيقى",
+   "lang": [
+    "عربية"
+   ],
+   "city": "الرباط",
+   "service": null,
+   "status": "live",
+   "checked": "2026-12-27"
+  },
+  {
+   "id": 37,
+   "name": "أضواء FM 3",
+   "init": "AD3",
+   "stream": "https://stream.zeno.fm/x4451xh0x1zuv",
+   "logo": "",
+   "cat": "موسيقى",
+   "lang": [
+    "عربية"
+   ],
+   "city": "الرباط",
+   "service": null,
+   "status": "live",
+   "checked": null
+  },
+  {
+   "id": 38,
+   "name": "أضواء FM 4",
+   "init": "AD4",
+   "stream": "https://stream.zeno.fm/8wrs2bh0x1zuv",
+   "logo": "",
+   "cat": "موسيقى",
+   "lang": [
+    "عربية"
+   ],
+   "city": "الرباط",
+   "service": null,
+   "status": "live",
+   "checked": null
+  },
+  {
+   "id": 39,
+   "name": "أضواء FM 5",
+   "init": "AD5",
+   "stream": "https://stream.zeno.fm/ezxx195gq2zuv",
+   "logo": "",
+   "cat": "موسيقى",
+   "lang": [
+    "عربية"
+   ],
+   "city": "الرباط",
+   "service": null,
+   "status": "live",
+   "checked": null
+  },
+  {
+   "id": 40,
+   "name": "أضواء FM 6",
+   "init": "AD6",
+   "stream": "https://stream.zeno.fm/tvxvud2kpm0uv",
+   "logo": "",
+   "cat": "موسيقى",
+   "lang": [
+    "عربية"
+   ],
+   "city": "الرباط",
+   "service": null,
+   "status": "live",
+   "checked": null
+  },
+  {
+   "id": 41,
+   "name": "HIT RADIO Burkina Faso",
+   "init": "HBF",
+   "stream": "https://hr-burkina.ice.infomaniak.ch/hr-burkina-128.mp3",
+   "logo": "https://www.hitradio.ma/_next/static/media/new_burkinafaso-2.c813f412.png",
+   "cat": "موسيقى",
+   "lang": [
+    "فرنسية"
+   ],
+   "city": "بوركينا فاسو",
+   "service": null,
+   "status": "live",
+   "checked": null
+  },
+  {
+   "id": 42,
+   "name": "HIT RADIO Centrafrique",
+   "init": "HCA",
+   "stream": "https://hr-rca.ice.infomaniak.ch/hr-rca-128.mp3",
+   "logo": "https://www.hitradio.ma/_next/static/media/img_centrafrique-2.c1117e39.png",
+   "cat": "موسيقى",
+   "lang": [
+    "فرنسية"
+   ],
+   "city": "أفريقيا الوسطى",
+   "service": null,
+   "status": "live",
+   "checked": null
+  },
+  {
+   "id": 43,
+   "name": "HIT RADIO Congo",
+   "init": "HCO",
+   "stream": "https://hr-congobrazza.ice.infomaniak.ch/hr-congobrazza-128.mp3",
+   "logo": "https://www.hitradio.ma/_next/static/media/congo.d79d6f80.png",
+   "cat": "موسيقى",
+   "lang": [
+    "فرنسية"
+   ],
+   "city": "الكونغو",
+   "service": null,
+   "status": "live",
+   "checked": null
+  },
+  {
+   "id": 44,
+   "name": "HIT RADIO Côte d'Ivoire",
+   "init": "HCI",
+   "stream": "https://hrci.ice.infomaniak.ch/ci-abidjan-128.mp3",
+   "logo": "https://www.hitradio.ma/_next/static/media/image-cote-devoir-2.db70765b.png",
+   "cat": "موسيقى",
+   "lang": [
+    "فرنسية"
+   ],
+   "city": "ساحل العاج",
+   "service": null,
+   "status": "live",
+   "checked": null
+  },
+  {
+   "id": 45,
+   "name": "HIT RADIO Gabon",
+   "init": "HGA",
+   "stream": "https://hr-gabon.ice.infomaniak.ch/hr-gabon-128.mp3",
+   "logo": "https://www.hitradio.ma/_next/static/media/img_gabon-2.257aa39e.png",
+   "cat": "موسيقى",
+   "lang": [
+    "فرنسية"
+   ],
+   "city": "الغابون",
+   "service": null,
+   "status": "live",
+   "checked": null
+  },
+  {
+   "id": 46,
+   "name": "HIT RADIO Niger",
+   "init": "HNI",
+   "stream": "https://hr-niger.ice.infomaniak.ch/hr-niger-128.mp3",
+   "logo": "https://www.hitradio.ma/_next/static/media/img_niger-2.d9ef6a90.png",
+   "cat": "موسيقى",
+   "lang": [
+    "فرنسية"
+   ],
+   "city": "النيجر",
+   "service": null,
+   "status": "live",
+   "checked": null
+  },
+  {
+   "id": 47,
+   "name": "HIT RADIO Tchad",
+   "init": "HTC",
+   "stream": "https://hr-tchad.ice.infomaniak.ch/hr-tchad-128.mp3",
+   "logo": "https://www.hitradio.ma/_next/static/media/HIT_RADIO_TCHAD-2.d1a48990.png",
+   "cat": "موسيقى",
+   "lang": [
+    "فرنسية"
+   ],
+   "city": "تشاد",
+   "service": null,
+   "status": "live",
+   "checked": null
+  },
+  {
+   "id": 48,
+   "name": "HIT RADIO Togo",
+   "init": "HTO",
+   "stream": "https://hrtogo.ice.infomaniak.ch/hr-togo-20.mp3",
+   "logo": "https://www.hitradio.ma/_next/static/media/new_togo-2.08a554c6.png",
+   "cat": "موسيقى",
+   "lang": [
+    "فرنسية"
+   ],
+   "city": "توغو",
+   "service": null,
+   "status": "live",
+   "checked": null
+  }
+ ]
+}

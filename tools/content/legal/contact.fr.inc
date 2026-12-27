@@ -1,0 +1,10 @@
+<p>Nous serons heureux de vous lire. Que vous souhaitiez proposer une nouvelle station, signaler un lien cassé ou corriger une information, nous lisons chaque message sérieux.</p>
+<p><strong>E-mail :</strong> <a href="mailto:contact@radiomaroc.live">contact@radiomaroc.live</a></p>
+<h2>Comment pouvons-nous vous aider ?</h2>
+<ul><li><strong>Proposer une station :</strong> envoyez le nom de la station, sa ville et le lien de son site ou de son flux.</li><li><strong>Signaler un lien cassé :</strong> indiquez la station, votre appareil, votre navigateur et ce qui s'affiche.</li><li><strong>Corriger une information :</strong> joignez la source si possible pour que nous vérifiions et corrigions.</li><li><strong>Propriétaires de stations et de marques :</strong> pour demander la modification de données ou le retrait d'un logo ou d'une station.</li><li><strong>Confidentialité et données :</strong> pour exercer vos droits d'accès, de rectification ou de suppression.</li><li><strong>Publicité et partenariats :</strong> nous accueillons les propositions compatibles avec l'indépendance du guide.</li></ul>
+<h2>Comment traitons-nous votre message ?</h2>
+<p>Nous répondons aux messages sérieux en général sous 48 à 72 heures ouvrées, et il nous faut parfois plus de temps pour les demandes qui exigent une vérification. Votre message reste confidentiel et nous ne le partageons avec personne, sauf obligation légale. Pour les détails, voir la <a href="/fr/confidentialite">politique de confidentialité</a>.</p>
+<h2>Avant de nous écrire</h2>
+<ul><li>Si le son ne marche pas, essayez une autre station et rechargez la page : le problème vient le plus souvent du serveur de la station. Notre guide pour <a href="/fr/ecouter-radio-maroc-en-ligne-gratuit">écouter la radio marocaine en ligne</a> propose des solutions à la plupart des problèmes.</li><li>Nous ne sommes pas responsables des programmes des radios ni de leur grille. Pour les questions de programmation, contactez directement la station via son site.</li></ul>
+<h2>Application mobile</h2>
+<p>Pour vos commentaires sur l'application, vous pouvez utiliser sa page Google Play ou nous écrire directement.</p>
